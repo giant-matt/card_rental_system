@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(\"venv/Scripts/pip\" install pyinstaller)",
+      "Bash(\"venv/Scripts/pyinstaller\" build_exe.spec --clean)",
+      "Bash(copy \"수업정보_카드정보_매칭완료.xlsx\" dist)",
+      "Bash(\"venv/Scripts/python\" -c \"from qr_decoder import decode_qr_code; print(f''Decoded: {decode_qr_code(\"\"94913301164224683507197\"\")}'')\")",
+      "Bash(\"venv/Scripts/python\" -c \"from qr_decoder import decode_qr_code; print(f''QR: 94913301164224683507197 -> {decode_qr_code(\"\"94913301164224683507197\"\")}'')\")",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
